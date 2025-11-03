@@ -1,0 +1,5 @@
+{
+  "name": "Vietnamese Lunch Order",
+  "description": "An application to browse a menu of Vietnamese lunch dishes, add them to an order, and assign each dish to a person. It helps organize group lunch orders easily.",
+  "requestFramePermissions": []
+}
